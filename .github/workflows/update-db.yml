@@ -1,0 +1,54 @@
+name: Weekly Wikidata DB Update
+
+on:
+  schedule:
+    # Runs every Sunday at 04:00 UTC (09:30 AM IST)
+    - cron: "0 4 * * 0"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Preview new cards without opening a Pull Request"
+        type: boolean
+        default: false
+      max_per_query:
+        description: "Maximum new cards to add per category query"
+        type: string
+        default: "15"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  update-db:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout CueUP-DB
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch new cards from Wikidata (CC0) & Wikipedia Pageviews
+        env:
+          PR_BODY_FILE: /tmp/pr_body.md
+        run: |
+          touch /tmp/pr_body.md
+          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
+            python scripts/update_db_from_wikidata.py --dry-run --max-per-query "${{ github.event.inputs.max_per_query || '15' }}"
+          else
+            python scripts/update_db_from_wikidata.py --max-per-query "${{ github.event.inputs.max_per_query || '15' }}"
+          fi
+
+      - name: Open Pull Request for review
+        if: ${{ github.event.inputs.dry_run != 'true' }}
+        uses: peter-evans/create-pull-request@v7
+        with:
+          commit-message: "chore: add new cards from Wikidata (CC0)"
+          title: "chore: weekly Wikidata DB update"
+          body-path: /tmp/pr_body.md
+          branch: chore/wikidata-update
+          delete-branch: true
+          labels: automated,database

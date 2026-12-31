@@ -24,3 +24,9 @@ See **`SCHEMA.md`** for the exact column specification.
 1. Open the matching category file (e.g. `movies.json`), add your new card objects inside `"cards"` following `SCHEMA.md` (use a unique `id`).
 2. Open **`index.json`**, update `"card_count"`, bump `"version"` (e.g. `1` → `2`), and set `"sha256": ""` (or update it to the file's lowercase LF SHA-256 hash).
 3. Commit to `main`. Players automatically fetch the new cards next time they open CueUp with internet!
+
+## Automated Weekly Updates (GitHub Actions + Wikidata CC0)
+- Workflow: `.github/workflows/update-db.yml` (runs every Sunday at 09:30 AM IST, or manually via **Actions → Weekly Wikidata DB Update → Run workflow**).
+- Script: `scripts/update_db_from_wikidata.py` (queries **Wikidata SPARQL (CC0 public domain)** + **Wikipedia Pageviews API** — 100% free, no API key, safe for commercial ad-supported apps).
+- Strictly **append-only**: opens a **Pull Request** (`chore/wikidata-update`) for quick review before merging to `main`, and automatically updates LF checksums in `index.json` and `manifest.json`.
+- Enable PR creation once in GitHub: **Settings → Actions → General → Workflow permissions → Read and write permissions** + check **Allow GitHub Actions to create and approve pull requests**.
