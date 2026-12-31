@@ -1,5 +1,58 @@
 {
-  "schema_version": 1,
-  "updated_at": "2026-12-31",
-  "packs": []
+    "schema_version":  1,
+    "updated_at":  "2026-12-31",
+    "packs":  [
+                  {
+                      "id":  "deck_ott_2025_2026",
+                      "version":  1,
+                      "name":  "OTT \u0026 Web Hits (2025-2026)",
+                      "description":  "Trending Indian \u0026 global streaming series",
+                      "category_id":  "movies",
+                      "subcategory_id":  "web_series",
+                      "icon_key":  "theaters",
+                      "difficulty_label":  "Easy",
+                      "file":  "latest_ott_2025_2026.json",
+                      "card_count":  17,
+                      "sha256":  "8ae73399aa85d356f1222e3a656deeea8779b2d0f36559f3a92ad46ab7e9a782"
+                  },
+                  {
+                      "id":  "deck_cricket_champions_2025_2026",
+                      "version":  1,
+                      "name":  "Cricket Champions (2025-2026)",
+                      "description":  "Title wins, breakout stars \u0026 fresh moments",
+                      "category_id":  "cricket",
+                      "subcategory_id":  "famous_cricket_moments",
+                      "icon_key":  "emoji_events",
+                      "difficulty_label":  "Easy",
+                      "file":  "cricket_champions_2025_2026.json",
+                      "card_count":  8,
+                      "sha256":  "8cab428f672c660281216b36dbdf3d2ace62a928c421d88d1ecb0c842a4edcc2"
+                  },
+                  {
+                      "id":  "deck_music_viral_2025_2026",
+                      "version":  1,
+                      "name":  "Music \u0026 Viral Stars (2025-2026)",
+                      "description":  "Breakout indie, regional \u0026 global singers",
+                      "category_id":  "personalities",
+                      "subcategory_id":  "singers_musicians",
+                      "icon_key":  "public",
+                      "difficulty_label":  "Easy",
+                      "file":  "music_viral_2025_2026.json",
+                      "card_count":  17,
+                      "sha256":  "b203eead3238f31e5f92a2f2a36c9456be5df40cbd71c0c5fcad235025e8b176"
+                  },
+                  {
+                      "id":  "deck_act_it_out_express",
+                      "version":  1,
+                      "name":  "Act It Out: Party Express",
+                      "description":  "Hilarious silent charades actions for parties",
+                      "category_id":  "party_gk",
+                      "subcategory_id":  "everyday_activities",
+                      "icon_key":  "celebration",
+                      "difficulty_label":  "Easy",
+                      "file":  "act_it_out_party_express.json",
+                      "card_count":  32,
+                      "sha256":  "606057aa6fc4d240141984213522a840ff0f52ec46229b33440c5ec090dfa14b"
+                  }
+              ]
 }

@@ -1,0 +1,701 @@
+{
+    "pack_id":  "cueup_master_en_5100",
+    "pack_version":  4,
+    "schema_version":  1,
+    "language":  "en",
+    "total_cards":  5100,
+    "last_updated":  "2026-12-31",
+    "categories":  [
+                       {
+                           "id":  "actors",
+                           "name":  "Actors \u0026 Actresses",
+                           "description":  "Indian \u0026 global screen stars",
+                           "icon_key":  "star",
+                           "color_role":  "TERTIARY",
+                           "sort_order":  1,
+                           "expected_count":  1100
+                       },
+                       {
+                           "id":  "movies",
+                           "name":  "Movies \u0026 Entertainment",
+                           "description":  "Regional, Hollywood, series \u0026 characters",
+                           "icon_key":  "movie",
+                           "color_role":  "PRIMARY",
+                           "sort_order":  2,
+                           "expected_count":  1400
+                       },
+                       {
+                           "id":  "cricket",
+                           "name":  "Cricket",
+                           "description":  "Indian, IPL, women\u0027s \u0026 world cricket",
+                           "icon_key":  "sports_cricket",
+                           "color_role":  "SECONDARY",
+                           "sort_order":  3,
+                           "expected_count":  1000
+                       },
+                       {
+                           "id":  "personalities",
+                           "name":  "Famous Personalities",
+                           "description":  "Sports, music, science \u0026 leaders",
+                           "icon_key":  "public",
+                           "color_role":  "PRIMARY",
+                           "sort_order":  4,
+                           "expected_count":  600
+                       },
+                       {
+                           "id":  "things",
+                           "name":  "Popular Things",
+                           "description":  "Brands, food, tech, places \u0026 objects",
+                           "icon_key":  "local_mall",
+                           "color_role":  "SECONDARY",
+                           "sort_order":  5,
+                           "expected_count":  600
+                       },
+                       {
+                           "id":  "party_gk",
+                           "name":  "Party \u0026 General Knowledge",
+                           "description":  "Animals, sports, landmarks \u0026 fun words",
+                           "icon_key":  "lightbulb",
+                           "color_role":  "TERTIARY",
+                           "sort_order":  6,
+                           "expected_count":  400
+                       }
+                   ],
+    "subcategories":  [
+                          {
+                              "id":  "animals",
+                              "category_id":  "party_gk",
+                              "name":  "Animals",
+                              "sort_order":  1,
+                              "expected_count":  60
+                          },
+                          {
+                              "id":  "animated_movies",
+                              "category_id":  "movies",
+                              "name":  "Animated Movies",
+                              "sort_order":  1,
+                              "expected_count":  58
+                          },
+                          {
+                              "id":  "authors_artists",
+                              "category_id":  "personalities",
+                              "name":  "Authors \u0026 Artists",
+                              "sort_order":  1,
+                              "expected_count":  70
+                          },
+                          {
+                              "id":  "bollywood_actors",
+                              "category_id":  "actors",
+                              "name":  "Bollywood Stars",
+                              "sort_order":  1,
+                              "expected_count":  240
+                          },
+                          {
+                              "id":  "bollywood_movies",
+                              "category_id":  "movies",
+                              "name":  "Bollywood",
+                              "sort_order":  2,
+                              "expected_count":  272
+                          },
+                          {
+                              "id":  "brands",
+                              "category_id":  "things",
+                              "name":  "Brands",
+                              "sort_order":  1,
+                              "expected_count":  100
+                          },
+                          {
+                              "id":  "business_personalities",
+                              "category_id":  "personalities",
+                              "name":  "Business Leaders",
+                              "sort_order":  2,
+                              "expected_count":  60
+                          },
+                          {
+                              "id":  "cars_vehicles",
+                              "category_id":  "things",
+                              "name":  "Cars \u0026 Vehicles",
+                              "sort_order":  2,
+                              "expected_count":  70
+                          },
+                          {
+                              "id":  "cartoons_universes",
+                              "category_id":  "things",
+                              "name":  "Cartoons \u0026 Anime",
+                              "sort_order":  3,
+                              "expected_count":  40
+                          },
+                          {
+                              "id":  "classic_legendary_stars",
+                              "category_id":  "actors",
+                              "name":  "Classic \u0026 Legendary Stars",
+                              "sort_order":  2,
+                              "expected_count":  80
+                          },
+                          {
+                              "id":  "comedians",
+                              "category_id":  "personalities",
+                              "name":  "Comedians",
+                              "sort_order":  3,
+                              "expected_count":  50
+                          },
+                          {
+                              "id":  "countries_cities",
+                              "category_id":  "things",
+                              "name":  "Countries \u0026 Cities",
+                              "sort_order":  4,
+                              "expected_count":  80
+                          },
+                          {
+                              "id":  "cricket_equipment",
+                              "category_id":  "cricket",
+                              "name":  "Equipment",
+                              "sort_order":  1,
+                              "expected_count":  30
+                          },
+                          {
+                              "id":  "cricket_grounds",
+                              "category_id":  "cricket",
+                              "name":  "Grounds",
+                              "sort_order":  2,
+                              "expected_count":  50
+                          },
+                          {
+                              "id":  "cricket_terminology",
+                              "category_id":  "cricket",
+                              "name":  "Terminology",
+                              "sort_order":  3,
+                              "expected_count":  90
+                          },
+                          {
+                              "id":  "everyday_activities",
+                              "category_id":  "party_gk",
+                              "name":  "Activities",
+                              "sort_order":  2,
+                              "expected_count":  50
+                          },
+                          {
+                              "id":  "everyday_objects",
+                              "category_id":  "things",
+                              "name":  "Everyday Objects",
+                              "sort_order":  5,
+                              "expected_count":  50
+                          },
+                          {
+                              "id":  "famous_cricket_moments",
+                              "category_id":  "cricket",
+                              "name":  "Famous Moments",
+                              "sort_order":  4,
+                              "expected_count":  50
+                          },
+                          {
+                              "id":  "fictional_characters",
+                              "category_id":  "movies",
+                              "name":  "Fictional Characters",
+                              "sort_order":  3,
+                              "expected_count":  70
+                          },
+                          {
+                              "id":  "food_beverages",
+                              "category_id":  "things",
+                              "name":  "Food \u0026 Drinks",
+                              "sort_order":  6,
+                              "expected_count":  120
+                          },
+                          {
+                              "id":  "franchises_universes",
+                              "category_id":  "movies",
+                              "name":  "Franchises \u0026 Universes",
+                              "sort_order":  4,
+                              "expected_count":  40
+                          },
+                          {
+                              "id":  "games_toys",
+                              "category_id":  "party_gk",
+                              "name":  "Games \u0026 Toys",
+                              "sort_order":  3,
+                              "expected_count":  40
+                          },
+                          {
+                              "id":  "historical_personalities",
+                              "category_id":  "personalities",
+                              "name":  "Historical Figures",
+                              "sort_order":  4,
+                              "expected_count":  70
+                          },
+                          {
+                              "id":  "hollywood_actors",
+                              "category_id":  "actors",
+                              "name":  "Hollywood Stars",
+                              "sort_order":  3,
+                              "expected_count":  140
+                          },
+                          {
+                              "id":  "hollywood_movies",
+                              "category_id":  "movies",
+                              "name":  "Hollywood",
+                              "sort_order":  5,
+                              "expected_count":  186
+                          },
+                          {
+                              "id":  "indian_male_cricketers",
+                              "category_id":  "cricket",
+                              "name":  "Indian Men",
+                              "sort_order":  5,
+                              "expected_count":  200
+                          },
+                          {
+                              "id":  "indian_women_cricketers",
+                              "category_id":  "cricket",
+                              "name":  "Indian Women",
+                              "sort_order":  6,
+                              "expected_count":  90
+                          },
+                          {
+                              "id":  "internet_culture",
+                              "category_id":  "things",
+                              "name":  "Internet Culture",
+                              "sort_order":  7,
+                              "expected_count":  60
+                          },
+                          {
+                              "id":  "intl_male_cricketers",
+                              "category_id":  "cricket",
+                              "name":  "International Men",
+                              "sort_order":  7,
+                              "expected_count":  190
+                          },
+                          {
+                              "id":  "intl_sports_personalities",
+                              "category_id":  "personalities",
+                              "name":  "Sports Icons",
+                              "sort_order":  5,
+                              "expected_count":  100
+                          },
+                          {
+                              "id":  "intl_women_cricketers",
+                              "category_id":  "cricket",
+                              "name":  "International Women",
+                              "sort_order":  8,
+                              "expected_count":  80
+                          },
+                          {
+                              "id":  "ipl_players",
+                              "category_id":  "cricket",
+                              "name":  "IPL Players",
+                              "sort_order":  9,
+                              "expected_count":  140
+                          },
+                          {
+                              "id":  "ipl_teams_franchises",
+                              "category_id":  "cricket",
+                              "name":  "IPL Teams",
+                              "sort_order":  10,
+                              "expected_count":  30
+                          },
+                          {
+                              "id":  "kannada_actors",
+                              "category_id":  "actors",
+                              "name":  "Kannada Stars",
+                              "sort_order":  4,
+                              "expected_count":  110
+                          },
+                          {
+                              "id":  "kannada_movies",
+                              "category_id":  "movies",
+                              "name":  "Kannada",
+                              "sort_order":  6,
+                              "expected_count":  96
+                          },
+                          {
+                              "id":  "malayalam_actors",
+                              "category_id":  "actors",
+                              "name":  "Malayalam Stars",
+                              "sort_order":  5,
+                              "expected_count":  130
+                          },
+                          {
+                              "id":  "malayalam_movies",
+                              "category_id":  "movies",
+                              "name":  "Malayalam",
+                              "sort_order":  7,
+                              "expected_count":  120
+                          },
+                          {
+                              "id":  "misc_fun_words",
+                              "category_id":  "party_gk",
+                              "name":  "Fun Party Words",
+                              "sort_order":  4,
+                              "expected_count":  40
+                          },
+                          {
+                              "id":  "other_indian_movies",
+                              "category_id":  "movies",
+                              "name":  "Other Indian",
+                              "sort_order":  8,
+                              "expected_count":  100
+                          },
+                          {
+                              "id":  "other_sports",
+                              "category_id":  "party_gk",
+                              "name":  "Other Sports",
+                              "sort_order":  5,
+                              "expected_count":  50
+                          },
+                          {
+                              "id":  "places_monuments",
+                              "category_id":  "party_gk",
+                              "name":  "Places \u0026 Monuments",
+                              "sort_order":  6,
+                              "expected_count":  60
+                          },
+                          {
+                              "id":  "professions",
+                              "category_id":  "party_gk",
+                              "name":  "Professions",
+                              "sort_order":  7,
+                              "expected_count":  50
+                          },
+                          {
+                              "id":  "public_political_figures",
+                              "category_id":  "personalities",
+                              "name":  "Public Figures",
+                              "sort_order":  6,
+                              "expected_count":  60
+                          },
+                          {
+                              "id":  "regional_indian_actors",
+                              "category_id":  "actors",
+                              "name":  "Regional Indian Stars",
+                              "sort_order":  6,
+                              "expected_count":  100
+                          },
+                          {
+                              "id":  "science_nature",
+                              "category_id":  "party_gk",
+                              "name":  "Science \u0026 Nature",
+                              "sort_order":  8,
+                              "expected_count":  50
+                          },
+                          {
+                              "id":  "scientists_inventors",
+                              "category_id":  "personalities",
+                              "name":  "Scientists \u0026 Inventors",
+                              "sort_order":  7,
+                              "expected_count":  70
+                          },
+                          {
+                              "id":  "singers_musicians",
+                              "category_id":  "personalities",
+                              "name":  "Singers \u0026 Musicians",
+                              "sort_order":  8,
+                              "expected_count":  120
+                          },
+                          {
+                              "id":  "tamil_actors",
+                              "category_id":  "actors",
+                              "name":  "Tamil Stars",
+                              "sort_order":  7,
+                              "expected_count":  150
+                          },
+                          {
+                              "id":  "tamil_movies",
+                              "category_id":  "movies",
+                              "name":  "Tamil",
+                              "sort_order":  9,
+                              "expected_count":  152
+                          },
+                          {
+                              "id":  "tech_gadgets",
+                              "category_id":  "things",
+                              "name":  "Tech \u0026 Gadgets",
+                              "sort_order":  8,
+                              "expected_count":  80
+                          },
+                          {
+                              "id":  "telugu_actors",
+                              "category_id":  "actors",
+                              "name":  "Telugu Stars",
+                              "sort_order":  8,
+                              "expected_count":  150
+                          },
+                          {
+                              "id":  "telugu_movies",
+                              "category_id":  "movies",
+                              "name":  "Telugu",
+                              "sort_order":  10,
+                              "expected_count":  156
+                          },
+                          {
+                              "id":  "tournaments_trophies",
+                              "category_id":  "cricket",
+                              "name":  "Tournaments",
+                              "sort_order":  11,
+                              "expected_count":  50
+                          },
+                          {
+                              "id":  "tv_shows",
+                              "category_id":  "movies",
+                              "name":  "TV Shows",
+                              "sort_order":  11,
+                              "expected_count":  70
+                          },
+                          {
+                              "id":  "web_series",
+                              "category_id":  "movies",
+                              "name":  "Web Series",
+                              "sort_order":  12,
+                              "expected_count":  80
+                          }
+                      ],
+    "decks":  [
+                  {
+                      "id":  "deck_latest_movies",
+                      "name":  "Latest Movies (2025-2026)",
+                      "description":  "Newest Bollywood, South, Hollywood \u0026 animated hits",
+                      "category_id":  "movies",
+                      "subcategory_id":  "bollywood_movies",
+                      "icon_key":  "local_movies",
+                      "difficulty_label":  "Easy",
+                      "is_default_favourite":  false
+                  },
+                  {
+                      "id":  "deck_bollywood_actors",
+                      "name":  "Bollywood Stars",
+                      "description":  "Hindi cinema icons \u0026 modern leads",
+                      "category_id":  "actors",
+                      "subcategory_id":  "bollywood_actors",
+                      "icon_key":  "star",
+                      "difficulty_label":  "Easy",
+                      "is_default_favourite":  false
+                  },
+                  {
+                      "id":  "deck_south_actors",
+                      "name":  "South Cinema Stars",
+                      "description":  "Telugu, Tamil, Malayalam \u0026 Kannada stars",
+                      "category_id":  "actors",
+                      "subcategory_id":  "telugu_actors",
+                      "icon_key":  "star",
+                      "difficulty_label":  "Mixed",
+                      "is_default_favourite":  false
+                  },
+                  {
+                      "id":  "deck_regional_actors",
+                      "name":  "Regional \u0026 Classic Legends",
+                      "description":  "Bengali, Marathi, Punjabi \u0026 golden-era icons",
+                      "category_id":  "actors",
+                      "subcategory_id":  "regional_indian_actors",
+                      "icon_key":  "star",
+                      "difficulty_label":  "Medium",
+                      "is_default_favourite":  false
+                  },
+                  {
+                      "id":  "deck_hollywood_actors",
+                      "name":  "Hollywood Stars",
+                      "description":  "Global leading actors \u0026 actresses",
+                      "category_id":  "actors",
+                      "subcategory_id":  "hollywood_actors",
+                      "icon_key":  "star",
+                      "difficulty_label":  "Mixed",
+                      "is_default_favourite":  false
+                  },
+                  {
+                      "id":  "deck_bollywood_movies",
+                      "name":  "Bollywood Movies",
+                      "description":  "Hindi blockbusters, classics \u0026 comedies",
+                      "category_id":  "movies",
+                      "subcategory_id":  "bollywood_movies",
+                      "icon_key":  "movie",
+                      "difficulty_label":  "Easy",
+                      "is_default_favourite":  false
+                  },
+                  {
+                      "id":  "deck_telugu_movies",
+                      "name":  "Telugu Cinema Hits",
+                      "description":  "Tollywood epics \u0026 mass entertainers",
+                      "category_id":  "movies",
+                      "subcategory_id":  "telugu_movies",
+                      "icon_key":  "theaters",
+                      "difficulty_label":  "Medium",
+                      "is_default_favourite":  false
+                  },
+                  {
+                      "id":  "deck_tamil_movies",
+                      "name":  "Tamil Blockbusters",
+                      "description":  "Kollywood action, thrillers \u0026 classics",
+                      "category_id":  "movies",
+                      "subcategory_id":  "tamil_movies",
+                      "icon_key":  "local_movies",
+                      "difficulty_label":  "Medium",
+                      "is_default_favourite":  false
+                  },
+                  {
+                      "id":  "deck_malayalam_kannada_movies",
+                      "name":  "Malayalam \u0026 Kannada Hits",
+                      "description":  "Mollywood, Sandalwood \u0026 regional gems",
+                      "category_id":  "movies",
+                      "subcategory_id":  "malayalam_movies",
+                      "icon_key":  "movie",
+                      "difficulty_label":  "Medium",
+                      "is_default_favourite":  false
+                  },
+                  {
+                      "id":  "deck_hollywood_movies",
+                      "name":  "Hollywood \u0026 Animation",
+                      "description":  "Global hits, sci-fi, animation \u0026 universes",
+                      "category_id":  "movies",
+                      "subcategory_id":  "hollywood_movies",
+                      "icon_key":  "local_movies",
+                      "difficulty_label":  "Mixed",
+                      "is_default_favourite":  false
+                  },
+                  {
+                      "id":  "deck_series_characters",
+                      "name":  "Series, TV \u0026 Characters",
+                      "description":  "Binge-worthy shows \u0026 iconic characters",
+                      "category_id":  "movies",
+                      "subcategory_id":  "web_series",
+                      "icon_key":  "theaters",
+                      "difficulty_label":  "Mixed",
+                      "is_default_favourite":  false
+                  },
+                  {
+                      "id":  "deck_indian_cricket",
+                      "name":  "Indian Cricket Heroes",
+                      "description":  "Men \u0026 women international stars",
+                      "category_id":  "cricket",
+                      "subcategory_id":  "indian_male_cricketers",
+                      "icon_key":  "sports_cricket",
+                      "difficulty_label":  "Easy",
+                      "is_default_favourite":  false
+                  },
+                  {
+                      "id":  "deck_ipl_superstars",
+                      "name":  "IPL Teams \u0026 Stars",
+                      "description":  "Franchises, finishers \u0026 T20 icons",
+                      "category_id":  "cricket",
+                      "subcategory_id":  "ipl_players",
+                      "icon_key":  "emoji_events",
+                      "difficulty_label":  "Easy",
+                      "is_default_favourite":  false
+                  },
+                  {
+                      "id":  "deck_world_cricket",
+                      "name":  "World Cricket Stars",
+                      "description":  "International men \u0026 women greats",
+                      "category_id":  "cricket",
+                      "subcategory_id":  "intl_male_cricketers",
+                      "icon_key":  "sports_cricket",
+                      "difficulty_label":  "Medium",
+                      "is_default_favourite":  false
+                  },
+                  {
+                      "id":  "deck_cricket_trivia",
+                      "name":  "Cricket Terms, Grounds \u0026 Moments",
+                      "description":  "Rules, trophies, gear \u0026 iconic moments",
+                      "category_id":  "cricket",
+                      "subcategory_id":  "cricket_terminology",
+                      "icon_key":  "emoji_events",
+                      "difficulty_label":  "Mixed",
+                      "is_default_favourite":  false
+                  },
+                  {
+                      "id":  "deck_singers_sports",
+                      "name":  "Music \u0026 Global Sports",
+                      "description":  "Playback icons, musicians \u0026 world athletes",
+                      "category_id":  "personalities",
+                      "subcategory_id":  "singers_musicians",
+                      "icon_key":  "public",
+                      "difficulty_label":  "Easy",
+                      "is_default_favourite":  false
+                  },
+                  {
+                      "id":  "deck_thinkers_leaders",
+                      "name":  "History, Science \u0026 Leaders",
+                      "description":  "Inventors, authors, comedians \u0026 pioneers",
+                      "category_id":  "personalities",
+                      "subcategory_id":  "scientists_inventors",
+                      "icon_key":  "public",
+                      "difficulty_label":  "Mixed",
+                      "is_default_favourite":  false
+                  },
+                  {
+                      "id":  "deck_food_brands",
+                      "name":  "Food, Brands \u0026 Rides",
+                      "description":  "Street food, global brands \u0026 iconic cars",
+                      "category_id":  "things",
+                      "subcategory_id":  "food_beverages",
+                      "icon_key":  "local_mall",
+                      "difficulty_label":  "Easy",
+                      "is_default_favourite":  false
+                  },
+                  {
+                      "id":  "deck_tech_world_things",
+                      "name":  "Tech, Trends \u0026 Places",
+                      "description":  "Gadgets, internet culture, cities \u0026 cartoons",
+                      "category_id":  "things",
+                      "subcategory_id":  "tech_gadgets",
+                      "icon_key":  "category",
+                      "difficulty_label":  "Mixed",
+                      "is_default_favourite":  false
+                  },
+                  {
+                      "id":  "deck_party_charades",
+                      "name":  "Party Actions, Animals \u0026 Games",
+                      "description":  "Activities, professions, games \u0026 fun words",
+                      "category_id":  "party_gk",
+                      "subcategory_id":  "everyday_activities",
+                      "icon_key":  "lightbulb",
+                      "difficulty_label":  "Easy",
+                      "is_default_favourite":  false
+                  },
+                  {
+                      "id":  "deck_gk_landmarks",
+                      "name":  "Landmarks, Sports \u0026 Science",
+                      "description":  "Monuments, world sports \u0026 nature trivia",
+                      "category_id":  "party_gk",
+                      "subcategory_id":  "places_monuments",
+                      "icon_key":  "lightbulb",
+                      "difficulty_label":  "Mixed",
+                      "is_default_favourite":  false
+                  }
+              ],
+    "files":  [
+                  {
+                      "file":  "actors.json",
+                      "category_id":  "actors",
+                      "card_count":  1100,
+                      "sha256":  "c7f0d49bdb1d0b1eb27f282291c6454ae701304d6f4aa034d75e9618957619d5"
+                  },
+                  {
+                      "file":  "movies.json",
+                      "category_id":  "movies",
+                      "card_count":  1400,
+                      "sha256":  "1f19d4b74b7961708a035cf7b01f90461cf310021957e8e34b3787862f32f032"
+                  },
+                  {
+                      "file":  "cricket.json",
+                      "category_id":  "cricket",
+                      "card_count":  1000,
+                      "sha256":  "8e29b6a8b38ba506630c02650d0eb16b2229dddd1115d21ff21271116c26547c"
+                  },
+                  {
+                      "file":  "personalities.json",
+                      "category_id":  "personalities",
+                      "card_count":  600,
+                      "sha256":  "0eb513d4aa70ff89d74cb9d784fe5c54b75a56e694b23aed3a8caf0100056c33"
+                  },
+                  {
+                      "file":  "things.json",
+                      "category_id":  "things",
+                      "card_count":  600,
+                      "sha256":  "bf72213c6b66701cef7801b056cef336646b64f073e0cffd799ddc8bbc16560f"
+                  },
+                  {
+                      "file":  "party_gk.json",
+                      "category_id":  "party_gk",
+                      "card_count":  400,
+                      "sha256":  "e704c76ceda8405f756f8f6fa1bf713fdb181d74e85e1c0ae3764c551644de44"
+                  }
+              ]
+}

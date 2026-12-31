@@ -1,0 +1,310 @@
+{
+    "id":  "deck_ott_2025_2026",
+    "version":  1,
+    "cards":  [
+                  {
+                      "id":  "rem_ott_pritam_and_pedro",
+                      "name":  "Pritam and Pedro",
+                      "category_id":  "movies",
+                      "subcategory_id":  "web_series",
+                      "difficulty":  "medium",
+                      "aliases":  [
+
+                                  ],
+                      "tags":  [
+                                   "ott",
+                                   "2026",
+                                   "hindi",
+                                   "latest"
+                               ],
+                      "region":  "india",
+                      "content_type":  "series"
+                  },
+                  {
+                      "id":  "rem_ott_made_in_india_a_titan_story",
+                      "name":  "Made in India: A Titan Story",
+                      "category_id":  "movies",
+                      "subcategory_id":  "web_series",
+                      "difficulty":  "medium",
+                      "aliases":  [
+
+                                  ],
+                      "tags":  [
+                                   "ott",
+                                   "2026",
+                                   "drama",
+                                   "latest"
+                               ],
+                      "region":  "india",
+                      "content_type":  "series"
+                  },
+                  {
+                      "id":  "rem_ott_musafir_cafe",
+                      "name":  "Musafir Cafe",
+                      "category_id":  "movies",
+                      "subcategory_id":  "web_series",
+                      "difficulty":  "medium",
+                      "aliases":  [
+
+                                  ],
+                      "tags":  [
+                                   "ott",
+                                   "2026",
+                                   "romance",
+                                   "latest"
+                               ],
+                      "region":  "india",
+                      "content_type":  "series"
+                  },
+                  {
+                      "id":  "rem_ott_operation_safed_sagar",
+                      "name":  "Operation Safed Sagar",
+                      "category_id":  "movies",
+                      "subcategory_id":  "web_series",
+                      "difficulty":  "medium",
+                      "aliases":  [
+
+                                  ],
+                      "tags":  [
+                                   "ott",
+                                   "2026",
+                                   "action",
+                                   "latest"
+                               ],
+                      "region":  "india",
+                      "content_type":  "series"
+                  },
+                  {
+                      "id":  "rem_ott_chiraiya",
+                      "name":  "Chiraiya",
+                      "category_id":  "movies",
+                      "subcategory_id":  "web_series",
+                      "difficulty":  "hard",
+                      "aliases":  [
+
+                                  ],
+                      "tags":  [
+                                   "ott",
+                                   "2026",
+                                   "drama",
+                                   "latest"
+                               ],
+                      "region":  "india",
+                      "content_type":  "series"
+                  },
+                  {
+                      "id":  "rem_ott_taskaree_the_smuggler_s_web",
+                      "name":  "Taskaree: The Smuggler\u0027s Web",
+                      "category_id":  "movies",
+                      "subcategory_id":  "web_series",
+                      "difficulty":  "medium",
+                      "aliases":  [
+                                      "Taskaree"
+                                  ],
+                      "tags":  [
+                                   "ott",
+                                   "2026",
+                                   "crime",
+                                   "latest"
+                               ],
+                      "region":  "india",
+                      "content_type":  "series"
+                  },
+                  {
+                      "id":  "rem_ott_raakh",
+                      "name":  "Raakh",
+                      "category_id":  "movies",
+                      "subcategory_id":  "web_series",
+                      "difficulty":  "medium",
+                      "aliases":  [
+
+                                  ],
+                      "tags":  [
+                                   "ott",
+                                   "2026",
+                                   "thriller",
+                                   "latest"
+                               ],
+                      "region":  "india",
+                      "content_type":  "series"
+                  },
+                  {
+                      "id":  "rem_ott_black_warrant",
+                      "name":  "Black Warrant",
+                      "category_id":  "movies",
+                      "subcategory_id":  "web_series",
+                      "difficulty":  "medium",
+                      "aliases":  [
+
+                                  ],
+                      "tags":  [
+                                   "ott",
+                                   "2025",
+                                   "crime",
+                                   "netflix"
+                               ],
+                      "region":  "india",
+                      "content_type":  "series"
+                  },
+                  {
+                      "id":  "rem_ott_khauf",
+                      "name":  "Khauf",
+                      "category_id":  "movies",
+                      "subcategory_id":  "web_series",
+                      "difficulty":  "medium",
+                      "aliases":  [
+
+                                  ],
+                      "tags":  [
+                                   "ott",
+                                   "2025",
+                                   "horror",
+                                   "prime"
+                               ],
+                      "region":  "india",
+                      "content_type":  "series"
+                  },
+                  {
+                      "id":  "rem_ott_call_me_bae",
+                      "name":  "Call Me Bae",
+                      "category_id":  "movies",
+                      "subcategory_id":  "web_series",
+                      "difficulty":  "easy",
+                      "aliases":  [
+
+                                  ],
+                      "tags":  [
+                                   "ott",
+                                   "2025",
+                                   "comedy",
+                                   "prime"
+                               ],
+                      "region":  "india",
+                      "content_type":  "series"
+                  },
+                  {
+                      "id":  "rem_ott_blade_runner_2099",
+                      "name":  "Blade Runner 2099",
+                      "category_id":  "movies",
+                      "subcategory_id":  "web_series",
+                      "difficulty":  "medium",
+                      "aliases":  [
+
+                                  ],
+                      "tags":  [
+                                   "ott",
+                                   "2026",
+                                   "scifi",
+                                   "prime"
+                               ],
+                      "region":  "international",
+                      "content_type":  "series"
+                  },
+                  {
+                      "id":  "rem_ott_the_night_agent",
+                      "name":  "The Night Agent",
+                      "category_id":  "movies",
+                      "subcategory_id":  "web_series",
+                      "difficulty":  "easy",
+                      "aliases":  [
+
+                                  ],
+                      "tags":  [
+                                   "ott",
+                                   "2025",
+                                   "thriller",
+                                   "netflix"
+                               ],
+                      "region":  "international",
+                      "content_type":  "series"
+                  },
+                  {
+                      "id":  "rem_ott_the_pitt",
+                      "name":  "The Pitt",
+                      "category_id":  "movies",
+                      "subcategory_id":  "web_series",
+                      "difficulty":  "medium",
+                      "aliases":  [
+
+                                  ],
+                      "tags":  [
+                                   "ott",
+                                   "2025",
+                                   "drama",
+                                   "medical"
+                               ],
+                      "region":  "international",
+                      "content_type":  "series"
+                  },
+                  {
+                      "id":  "rem_ott_adolescence",
+                      "name":  "Adolescence",
+                      "category_id":  "movies",
+                      "subcategory_id":  "web_series",
+                      "difficulty":  "easy",
+                      "aliases":  [
+
+                                  ],
+                      "tags":  [
+                                   "ott",
+                                   "2025",
+                                   "drama",
+                                   "netflix"
+                               ],
+                      "region":  "international",
+                      "content_type":  "series"
+                  },
+                  {
+                      "id":  "rem_ott_the_studio",
+                      "name":  "The Studio",
+                      "category_id":  "movies",
+                      "subcategory_id":  "web_series",
+                      "difficulty":  "medium",
+                      "aliases":  [
+
+                                  ],
+                      "tags":  [
+                                   "ott",
+                                   "2025",
+                                   "comedy"
+                               ],
+                      "region":  "international",
+                      "content_type":  "series"
+                  },
+                  {
+                      "id":  "rem_ott_pluribus",
+                      "name":  "Pluribus",
+                      "category_id":  "movies",
+                      "subcategory_id":  "web_series",
+                      "difficulty":  "hard",
+                      "aliases":  [
+
+                                  ],
+                      "tags":  [
+                                   "ott",
+                                   "2025",
+                                   "scifi"
+                               ],
+                      "region":  "international",
+                      "content_type":  "series"
+                  },
+                  {
+                      "id":  "rem_ott_andor",
+                      "name":  "Andor",
+                      "category_id":  "movies",
+                      "subcategory_id":  "web_series",
+                      "difficulty":  "easy",
+                      "aliases":  [
+
+                                  ],
+                      "tags":  [
+                                   "ott",
+                                   "2025",
+                                   "scifi",
+                                   "star_wars"
+                               ],
+                      "region":  "international",
+                      "content_type":  "series"
+                  }
+              ]
+}
