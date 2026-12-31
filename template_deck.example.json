@@ -1,0 +1,28 @@
+{
+  "id": "deck_example_2027",
+  "version": 1,
+  "cards": [
+    {
+      "id": "rem_mov_example_1",
+      "name": "Example Movie Title",
+      "category_id": "movies",
+      "subcategory_id": "bollywood_movies",
+      "difficulty": "easy",
+      "aliases": ["Short Name"],
+      "tags": ["2027", "latest"],
+      "region": "india",
+      "content_type": "movie"
+    },
+    {
+      "id": "rem_mov_example_2",
+      "name": "Second Movie Title",
+      "category_id": "movies",
+      "subcategory_id": "hollywood_movies",
+      "difficulty": "medium",
+      "aliases": [],
+      "tags": ["2027", "latest"],
+      "region": "international",
+      "content_type": "movie"
+    }
+  ]
+}
