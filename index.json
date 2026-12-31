@@ -13,7 +13,7 @@
                       "difficulty_label":  "Easy",
                       "file":  "latest_ott_2025_2026.json",
                       "card_count":  17,
-                      "sha256":  "8ae73399aa85d356f1222e3a656deeea8779b2d0f36559f3a92ad46ab7e9a782"
+                      "sha256":  "6c0cce68113414dfbaff54e4cfa883ad981018db170f326de72824d07281e5d4"
                   },
                   {
                       "id":  "deck_cricket_champions_2025_2026",
@@ -26,7 +26,7 @@
                       "difficulty_label":  "Easy",
                       "file":  "cricket_champions_2025_2026.json",
                       "card_count":  8,
-                      "sha256":  "8cab428f672c660281216b36dbdf3d2ace62a928c421d88d1ecb0c842a4edcc2"
+                      "sha256":  "119daa1530c2453bc832af20fd734e11bb355e7051a1449accfb4f71a0b70e58"
                   },
                   {
                       "id":  "deck_music_viral_2025_2026",
@@ -39,7 +39,7 @@
                       "difficulty_label":  "Easy",
                       "file":  "music_viral_2025_2026.json",
                       "card_count":  17,
-                      "sha256":  "b203eead3238f31e5f92a2f2a36c9456be5df40cbd71c0c5fcad235025e8b176"
+                      "sha256":  "b51ecd23f50e2c6541f57986d9d8bbcf4324736eff352317a532e4d4084547f9"
                   },
                   {
                       "id":  "deck_act_it_out_express",
@@ -52,7 +52,7 @@
                       "difficulty_label":  "Easy",
                       "file":  "act_it_out_party_express.json",
                       "card_count":  32,
-                      "sha256":  "606057aa6fc4d240141984213522a840ff0f52ec46229b33440c5ec090dfa14b"
+                      "sha256":  "08408fe2d153fcd27e77a2124962e90fba184f45f082af4dd8b4326bfd8df631"
                   }
               ]
 }
